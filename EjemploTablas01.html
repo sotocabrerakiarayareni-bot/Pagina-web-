@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Ejemplos de tablas en HTML</title>
+<style>
+<body> {
+ font-family: Arial, sans-serif;
+ background-color: #f4f6f8;
+ margin: 20px;
+ color: #333;
+}
+
+h1, h2 {
+ color:#1f4e79;
+}
+table {
+ width: 80%;
+ border-collapse: collapse;
+ margin-bottom: 30px;
+ background-color: White;
+ box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+ th, td {
+ border: 1px solid #999;
+ padding: 12px; 
+ text-align: center;
+}
+ 
+th{
+ background-color:#d9eaf7;
+}
+tr:nth-child(even) {
+background-color: #f9f9f9;
+}
+ 
+.tabla-imágenes img {
+ width: 120px;
+ height: 80px;
+ object-fit: cover;
+ border-radius: 8px;
+ transition: transform o.3s ease;
+ }
+.tabla-imágenes img:hover {
+ transforms: scale(1.05);
+}
+
+.nota {
+  background: #fff8dc;
+  border-left: 5px solid #f0ad4e;
+  padding: 10px;
+  width: 80%;
+  margin-bottom: 20px;
+ }
+ </style>
+</head>
+<body>
+
+ <h1>Ejemplo de uso de tablas en HTML</h1>
+
+<div class="nota">
+ <strong>Nota para clase:</strong> Las tablas se usan para organizar información en filas y columnas.
+ No se recomienda usarlas para diseñar toda la pagina, sino para mostrar datos estructurados.
+</div>
+
+<h2>1. Tabla con datos y texto</h2>
+<table>
+ <thead>
+  <tr>
+    <th>Nombre</th>
+    <th>Edad</th>
+    <th>Curso</th>
+    <th>Comentario</th>
+   </tr>
+  </thead>
+ <tbody>
+ <tr>
+    <td>Ana</td>
+    <td>16</td>
+    <td>HTML Básico</td>
+    <td>Le interesa el diseño web.</td>
+   </tr>
+ <tr>
+    <td>Carlos</td>
+    <td>17</td>
+    <td>CSS inicial</td>
+    <td>Quiere crear paginas modernas.</td>
+   </tr>
+ <tr>
+    <td>Maria</td>
+    <td>16</td>
+    <td>Introducción a JavaScript.</td>
+    <td>Le gustan las paginas interactivas.</td>
+   </tr>
+</tbody>
+</table>
+
+<h2>2. Tabla con imágenes que funcionan como vínculos</h2>
+<table class="tabla-imágenes">
+<thead>
+ <tr>
+  <th>Sitio</th>
+  <th>Imagen</th>
+    <th>Descripción</th>
+   </tr>
+  </thead>
+ <tbody>
+ <tr>
+    <td>Wikipedia</td>
+    <td>
+<a href="https://es.wikipedia.org/wiki/Wikipedia:Portada">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQdruw4W99h1uVQLDbYDx3Hjcuapby9MSueg&s" alt="Ir a Wikipedia">
+</a>
+</td>
+<td>Haz clic en la imagen para abrir Wikipedia.</td>
+</tr>
+ <tr>
+    <td>Youtube</td>
+    <td>
+<a href="https://www.youtube.com/">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtfK8w-kFKaN-XL6r-3ZwBnX15I4E8mw5KOg&s" alt="Ir a Youtube">
+</a>
+</td>
+<td>Haz clic en la imagen para abrir Youtube.</td>
+</tr>
+ <tr>
+    <td>Perritos Juguetones</td>
+    <td>
+<a href="https://www.rover.com/es/blog/perros-graciosos/">
+<img src="https://media.losandes.com.ar/p/1c028fbae730bf335c74034f3aab1d08/adjuntos/368/imagenes/100/091/0100091333/1200x675/smart/estas-son-las-cinco-razas-perros-mas-juguetonas-web.jpg" width="120">
+</a>
+</td>
+<td>Haz clic en la imagen para abrir Perritos Juguetones.</td>
+</tr>
+</tbody>
+</table>
+<Center><a href="IPN.html">REGRESAR</Center> 
+</body>
+</html>

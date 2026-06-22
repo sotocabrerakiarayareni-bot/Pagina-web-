@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <title>Formulario con estilo</title>
+<style>
+ body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.formulario {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+h2 {
+ text-align: center;
+  color: #333;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+textarea {
+ resize: none;
+}
+.botón {
+ margin-top: 15px;
+ background-color: #1f4e79;
+ color: white;
+ border: none;
+ cursor: pointer;
+ transition: background 0.3s;
+
+}
+
+.botón:hover {
+  background-color: #163a5c;
+}
+</style>
+</head>
+<body>
+
+<div class="formulario">
+  <h2>Contacto</h2>
+<form action="Resultado.html">
+<label>Nombre</label>
+<input type="text" placeholder="Escribe tu nombre">
+
+
+<label>Genero</label>
+<input type="radio" name="genero" value="masculino"> Masculino<br>
+<input type="radio" name="genero" value="femenino"> Femenino<br>
+<br>
+   <label>Email</label>
+   <input type="email" placeholder="Correo@ejemplo.com">
+
+   <label>Pais</label>
+  <select>
+ <option<Mexico</option>
+ <option<Sudafrica</option>
+ <option<Corea del Sur</option>
+</select>
+
+   <label>Mensaje</label>
+<textarea rows="4"></textarea>
+<input type="submit" value="Enviar" class="botón">
+</form>
+</div>
+
+</body>
+</html>
